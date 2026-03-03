@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* LOGIN PAGE */
+.login-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #66ead0, #4ba0a2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.login-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 30px rgba(0,0,0,0.3);
+}
+
+.login-btn {
+  background-color: #4428a7;
+  border: none;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #1e7e34;
+  transform: scale(1.05);
+}
+
+/* ADMIN PAGE */
+.admin-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff766, #ff5e62);
+  padding-top: 40px;
+}
+
+.admin-title {
+  color: white;
+  font-weight: bold;
+}
+
+.product-card {
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 25px rgba(0,0,0,0.3);
+}
+
+.logout-btn {
+  background-color: #dc3545;
+  border: none;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background-color: #a71d2a;
+  transform: scale(1.05);
+}
+
+/* USER PAGE */
+.user-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  padding-top: 40px;
+}
+
+.user-title {
+  color: white;
+  font-weight: bold;
+}
+
+.search-btn {
+  background-color: #fbff07;
+  border: none;
+  transition: 0.3s;
+}
+
+.search-btn:hover {
+  background-color: #fffb00;
+  transform: scale(1.05);
+}
+
+.weather-card {
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.weather-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 30px rgba(0,0,0,0.3);
+}
